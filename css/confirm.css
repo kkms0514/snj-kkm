@@ -1,0 +1,77 @@
+@charset "UTF-8";
+
+* {-webkit-appearance: none;/*webkit系ブラウザのデフォルトスタイル*/
+    appearance: none;
+}
+
+/* 基本的なスタイル */
+.contact-form {
+    max-width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    font-size:1.8rem;
+  }
+  
+  .form-group {
+    display:block;
+    margin-bottom: 20px;
+    text-align: left;
+
+  }
+  
+  .form-group p {
+    display: block;
+    width:100%;
+    margin-bottom:20px;
+    font-weight: bold;
+
+  }
+
+  .required {
+    color: red;
+  }
+  
+input {
+    display: block;
+    width: 300px;
+    padding: 10px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    margin:10px auto;
+
+  }
+
+.g-recaptcha{
+    width:304px;
+margin:0 auto;
+
+}
+
+  
+  button:hover {
+    background-color: #0056b3;
+  }
+
+  @media screen and (max-width: 768px) {
+    .contact-form {
+        max-width:100%;
+        padding: 3%;
+      }
+
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        width:80%;
+      }
+
+      .form-group textarea {
+        width:100%;
+      }
+
+
+
+  }
