@@ -1,0 +1,11 @@
+<FilesMatch "(^\.|config\.php|db\.php|secrets\.json)">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+Options -Indexes
+
+<Files .htaccess>
+    Order allow,deny
+    Deny from all
+</Files>

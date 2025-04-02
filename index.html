@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="img/favicon.ico">
+<title>Recipe Diary</title>
+<meta name="description" content="テキストテキストテキストテキストテキストテキストテキストテキスト">
+<link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css"><!--リセット用CSS-->
+<!-- jQuery 3.6.0のCDN -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- jQuery UIの読み込み (jQueryが先) -->
+<script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
+
+
+<link rel="stylesheet" href="style.css">
+<script>
+$(function(){
+  $('.btn-trigger').on('click', function() {
+    $(this).toggleClass('active');
+    return false;
+  });
+});
+</script>
+
+
+</head>
+
+<body>
+
+<!--header-->
+<header class="header">
+<div class="header_wrapper">
+<h1 class="site-title"><a href="index.html"> <img src=img/logo.svg alt="snj-kkm portfolio"></a></h1>
+
+<!--nav-->
+<nav class="g-nav">
+<ul class="nav-list"> 
+<li><a href="#home">Home</a></li>
+<li><a href="#work">Work</a></li>
+<li><a href="#news">Skill</a></li>
+<li><a href="#news">Lab.</a></li>      
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+<!--<li><a href="#"> <img src=img/icon-instagram.png alt="instagram"></a></li>-->
+</ul>
+</nav><!--/nav--> 
+
+<div class="content">
+<section>
+<button type="button" class="btn-trigger" id="btn03" onclick="navFunc()">
+     
+<!--<span class="btn-trigger" id="btn03">-->
+    <span></span>
+    <span></span>
+    <span></span>
+<!--</span>-->
+</button>
+
+</section>
+</div>
+
+</div><!--header_wrapper--> 
+
+
+
+</header><!--header-->
+
+<!--mainvisual-->
+<div class="mainvisual-pc"><img src="img/mainvisual-pc.jpg"></div>
+<div class="mainvisual-sp"><img src="img/mainvisual-sp.jpg"></div>
+<!--/mainvisual-->
+
+<!--main-->
+<main>
+
+<!--ShowCase-->
+<section class="showcase wrapper">
+<h2 class="sub-title"><span>作品紹介</span><br>SHOW CASE</h2>
+
+<!--flex-->
+<div class="flex">
+<div class="flex-inner">
+<div class="flex-title"><h3>サンプル01</h3><p>テキストテキストテキストテキストテキストテキスト</p></div>
+<img src="img/showcase01.jpg"></div>
+
+<div class="flex-inner">
+<div class="flex-title"><h3>サンプル02</h3><p>テキストテキストテキストテキストテキストテキスト</p></div>
+<img src="img/showcase02.jpg"></div>
+
+<div class="flex-inner">
+<div class="flex-title"><h3>サンプル03</h3><p>テキストテキストテキストテキストテキストテキスト</p></div>
+<img src="img/showcase03.jpg"></div><!--/flex-->
+</section><!--/ShowCase-->
+
+
+<!--AboutMe-->
+<section class="aboutme wrapper">
+<h2 class="sub-title"><span>自己紹介</span><br>About me</h2>
+    
+<!--flex-->
+<div class="flex">
+<div class="flex-inner left">
+<p class="copy_en">Not Just a Designer.<br>Not Just a Coder.</p>
+<p class="copy_jp">デザイナーだけじゃない.<span>コーダーだけでもない.</span></p>
+<p class="name">NAME:SNJ-kkm</p>
+<div class="line-right">
+<p class="bio">BIO<span>-略歴-</span></p>
+</div><!--Line-right-->
+<p class="bio_txt">コメントコメントコメントコメントコメントコメントコメント</p>
+<p class="hello">Hello & more<span>-いまの自分とちょっと先のこと-</span></p>
+<p class="hello_txt">コメントコメントコメントコメントコメントコメントコメント</p>
+</div><!--flex-inner left-->
+<div class="flex-inner right"><img src="img/showcase02.jpg"></div>
+</div><!--/flex-->
+</section><!--/AboutMe-->
+
+</main><!--/main-->
+
+<!--footer-->
+<footer class="footer">
+<div class="footer-bg">
+<div class="footer-flex">
+<div class="footer-logo"><a href="index.html"><img src="img/logo.svg" alt="snj-kkm portfolio"></a></div>
+<ul class="footer-list"> 
+    <li><a href="#home">Home</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#news">Skill</a></li>
+    <li><a href="#news">Lab.</a></li>      
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <!--<li><a href="#"><img src=img/icon-instagram.png alt="instagram"></a></li>-->
+    </ul>
+</div>
+
+</div>
+
+<p class="footer-copy">&copy; Snj-kkm PORTFOLIO</p>
+</footer><!--/footer-->
+
+<script>
+    function navFunc() {
+        console.log("navFunc() が実行されました"); // コンソールに表示
+        alert("ボタンが押されました！");
+                document.querySelector('html').classList.toggle('open');
+            }
+    
+    </script>
+</body>
