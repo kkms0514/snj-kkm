@@ -20,7 +20,7 @@
 <!--showcase-outer-->
 <div class="showcase-outer">
 <div class="showcase-box">
-<div class="showcase-txt"><h3>サンプル01</h3><p>テキストテキストテキストテキストテキストテキスト</p></div>
+<div class="showcase-txt"><h3>サンプル0123</h3><p>テキストテキストテキストテキストテキストテキスト</p></div>
 <img src="img/showcase01.jpg"></div><!--/showcase-box-->
 
 <div class="showcase-box">
